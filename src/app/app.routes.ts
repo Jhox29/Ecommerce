@@ -4,8 +4,18 @@ import { DetailsProduct } from './pages/details-product/details-product';
 import { Category } from './pages/category/category';
 import { Cart } from './pages/cart/cart';
 import { Checkout } from './pages/checkout/checkout';
+import { Login } from './pages/login/login';
+import { Register } from './pages/register/register';
 
 export const routes: Routes = [
+    {
+        path: 'login',
+        component: Login,
+    },
+    {
+        path: 'registro',
+        component: Register,
+    },
     {
         path: '',
         component: Home,

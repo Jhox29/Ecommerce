@@ -1,0 +1,33 @@
+<div class="body">
+  <h2>Crear cuenta</h2>
+
+  @if (error()) {
+  <p style="color: red;">{{ error() }}</p>
+  }
+
+  <div>
+    <label>Nombre</label>
+    <input class="input" type="text" [(ngModel)]="firstName" placeholder="Nombre" />
+  </div>
+
+  <div>
+    <label>Apellido</label>
+    <input class="input" type="text" [(ngModel)]="lastName" placeholder="Apellido" />
+  </div>
+
+  <div>
+    <label>Email</label>
+    <input class="input" type="email" [(ngModel)]="email" placeholder="Email" />
+  </div>
+
+  <div>
+    <label>Contraseña</label>
+    <input class="input" type="password" [(ngModel)]="password" placeholder="Contraseña" />
+  </div>
+
+  <button class="button" (click)="register()" [disabled]="loading()">
+    {{ loading() ? 'Cargando...' : 'Registrarse' }}
+  </button>
+
+  <p>¿Ya tienes cuenta? <a routerLink="/login">Inicia sesión</a></p>
+</div>

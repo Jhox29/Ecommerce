@@ -1,0 +1,24 @@
+<div class="body">
+  <h2>Iniciar sesión</h2>
+
+  @if (error()) {
+  <p style="color: red;">{{ error() }}</p>
+  }
+
+  <div>
+    <label>Email</label>
+    <input type="email" [(ngModel)]="email" placeholder="Email" style="width: 100%; padding: 8px; margin: 8px 0;" />
+  </div>
+
+  <div>
+    <label>Contraseña</label>
+    <input type="password" [(ngModel)]="password" placeholder="Contraseña"
+      style="width: 100%; padding: 8px; margin: 8px 0;" />
+  </div>
+
+  <button (click)="login()" [disabled]="loading()" style="width: 100%; padding: 10px; margin-top: 10px;">
+    {{ loading() ? 'Cargando...' : 'Entrar' }}
+  </button>
+
+  <p>¿No tienes cuenta? <a routerLink="/registro">Regístrate</a></p>
+</div>
